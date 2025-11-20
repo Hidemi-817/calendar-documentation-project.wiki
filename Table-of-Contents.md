@@ -1,24 +1,28 @@
 # Table of Contents
 
 ## 1. Get Started
-* What can you do with Google Calendar?
+* What you can do with Google Calendar
 * Download and install
 ## 2. Calendar
-* Create your calendar
-* Customize your calendar settings
-* Share your calendar
-* Switch calendars between your multiple accounts
-* Set country-specific holidays
+* Create a calendar
+* Customize calendar settings
+* Share a calendar
+* Switch between multiple accounts
+* Add country-specific holidays
 ## 3. Tasks
-* Create your task
-* User reminders
+* Create tasks
+* Set reminders
 ## 4. Events
-* Create your events
-* Delete your events
-* Invite participants to your events
-* Track responses to your events
-* 
+* Create events
+* Delete events
+* Invite participants
+* Respond to invitations
 ## 5. Troubleshooting
+* Fix sync issues
+* Block or report spam
+* Resolve import problems
+* Track event responses
+
 
 
 
