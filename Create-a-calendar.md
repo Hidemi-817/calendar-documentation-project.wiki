@@ -7,34 +7,38 @@ you can add a new calendar.
 
 ## Prerequisites
 - You have a Google Account.
+- You can only create new calendars from a browser.
 
 ## Steps
 
-### Step 1: Open Google Calendar
-**Option 1**: Click [here](https://accounts.google.com/v3/signin/accountchooser?dsh=S-1375393713%3A1763817682803595&elo=1&ifkv=ARESoU1sy4y7DeO5aHVwXAupLWA44hBFEz0FZ_95B3Y-7ZjOW6I4_wNAaoele6altW6a_LgSYagH8g&flowName=GlifWebSignIn&flowEntry=ServiceLogin) and login to your Google Account. 
-**Option 2**: 
+### Step 1: 
+On your computer, login to Google Calendar.
 
-![Screenshot description](../images/screenshots/filename.png)
+### Step 2: 
+Click **settings icon** and then **Settings**.
 
-**What you see:**
-- [Element 1]
-- [Element 2]
+<img width="302" height="253" alt="Click settings" src="https://github.com/user-attachments/assets/8b4e5396-6463-456c-93ed-1d80fa9d08db" />
 
-### Step 2: [Action]
-[Detailed instruction]
+### Step 3:
+From the side bar, select **Create new calendar**.
 
-![Screenshot description](../images/screenshots/filename.png)
+<img width="197" height="293" alt="Click create new calendar" src="https://github.com/user-attachments/assets/15c3408c-dabe-4a8f-9b66-8161cfe2f007" />
 
-### Step 3: [Action]
-[Detailed instruction]
+### Step 4: 
+Add a name and description for your calendar.
+
+<img width="282" height="332" alt="Add name" src="https://github.com/user-attachments/assets/db5c1de1-fe60-4247-b559-ea57f9d49491" />
+
+### Step 5:
+Click **Create calendar**.
 
 ## Expected Result
-[What success looks like]
+You will find the new calendar under **My calendars**.
+
+<img width="175" height="154" alt="My calendars" src="https://github.com/user-attachments/assets/995f8a2f-84f1-4813-a6d2-44c6722baaa9" />
 
 ## Related Topics
-- [Link to concept]
-- [Link to related task]
-- [Link to reference]
+- [2. Login to Google Calendar](#2.-Login-to-Google-Calendar)
 
 ---
 **Topic Type:** Task  
