@@ -17,12 +17,9 @@
 11. Delete events
 12. Invite participants
 13. Respond to invitations
-## Troubleshooting
-14. Fix sync issues
-15. Block or report spam
-16. Resolve import problems
-17. Track event responses
-
+## Safe and accessible use
+14. Accessibility
+15. [Privacy and terms](https://policies.google.com/privacy?hl=en)
 
 
 
