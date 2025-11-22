@@ -2,7 +2,7 @@
 
 ## 1. Get Started
 * What you can do with Google Calendar
-* Download and install
+* Login to Google Calendar
 ## 2. Calendar
 * Create a calendar
 * Customize calendar settings
