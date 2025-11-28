@@ -11,7 +11,7 @@
 7. Add country-specific holidays
 ## Tasks
 8. Create tasks
-9. How to mark a task as complete
+9. Mark a task as complete
 ## Events
 10. Create events
 11. Delete events
