@@ -1,17 +1,17 @@
 # Table of Contents
 
 ## Get Started
-1. What you can do with Google Calendar
-2. Login to Google Calendar
+1. [What you can do with Google Calendar](#What-you-can-do-with-Google-Calendar)
+2. [Login to Google Calendar](#Login-to-Google-Calendar)
 ## Calendar
-3. Create a calendar
+3. [Create a calendar](#Creat-a-calendar)
 4. Customize calendar settings
 5. Share a calendar
-6. Switch between multiple accounts
-7. Add country-specific holidays
+6. [Switch between multiple accounts](#Switch-between-multiple-accounts)
+7. [Add country-specific holidays](#Add-country-specific-holidays)
 ## Tasks
-8. Create tasks
-9. Mark a task as complete
+8. [Create tasks](#Create-tasks)
+9. [Mark a task as complete](#Mark-a-task-as-complete)
 ## Events
 10. Create events
 11. Delete events
