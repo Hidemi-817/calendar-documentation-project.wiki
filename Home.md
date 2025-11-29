@@ -13,13 +13,13 @@
 8. [Create tasks](#Create-tasks)
 9. [Mark a task as complete](#Mark-a-task-as-complete)
 ## Events
-10. Create events
+10. [Create events](#Create-events)
 11. Delete events
 12. Invite participants
-13. Respond to invitations
+13. [Respond to invitations](#Respond-to-invitations)
 ## Safe and accessible use
-14. Accessibility
-15. [Privacy and terms](https://policies.google.com/privacy?hl=en)
+14. [Accessibility](#Accessibility)
+15. Privacy and terms
 
 
 
