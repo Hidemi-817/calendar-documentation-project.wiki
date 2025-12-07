@@ -1,4 +1,4 @@
-Link to Swagger hub ([Link to Swagger hub](https://app.swaggerhub.com/apis/tcloc-d47/Exam/1.0.0))
+[Link to Swagger hub](https://app.swaggerhub.com/apis/tcloc-d47/Exam/1.0.0)
 
 # Table of Contents
 
