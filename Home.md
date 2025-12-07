@@ -1,6 +1,7 @@
+Link to Swagger hub ([Link to Swagger hub](https://app.swaggerhub.com/apis/tcloc-d47/Exam/1.0.0))
+
 # Table of Contents
 
-Link to Swagger hub ([Link to Swagger hub](https://app.swaggerhub.com/apis/tcloc-d47/Exam/1.0.0))
 
 ## Get Started
 1. [What you can do with Google Calendar](#What-you-can-do-with-Google-Calendar)
