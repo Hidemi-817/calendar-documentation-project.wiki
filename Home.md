@@ -1,5 +1,7 @@
 # Table of Contents
 
+Link to Swagger hub ([Link to Swagger hub](https://app.swaggerhub.com/apis/tcloc-d47/Exam/1.0.0))
+
 ## Get Started
 1. [What you can do with Google Calendar](#What-you-can-do-with-Google-Calendar)
 2. [Login to Google Calendar](#Login-to-Google-Calendar)
@@ -20,6 +22,8 @@
 ## Safe and accessible use
 14. [Accessibility](#Accessibility)
 15. Privacy and terms
+
+
 
 
 
